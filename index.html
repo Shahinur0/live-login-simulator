@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Login Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="login-card">
+
+            <h1>Login Simulator</h1>
+
+            <p>Educational Demonstration</p>
+
+            <form id="loginForm">
+
+                <label>Username</label>
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter demo username"
+                    maxlength="30"
+                    required
+                >
+
+                <label>Password (Demo only)</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter a fake password"
+                    maxlength="30"
+                    required
+                >
+
+                <button type="submit">Submit Demo</button>
+
+            </form>
+
+            <p id="message"></p>
+
+            <div class="footer">
+                Educational Project | No real passwords collected
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
